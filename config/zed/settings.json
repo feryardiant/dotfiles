@@ -322,8 +322,7 @@
   },
   "ssh_connections": [
     {
-      "host": "office.lan",
-      "nickname": "Office Root",
+      "host": "office",
       "username": "root",
       "args": [
         "-i",
@@ -335,11 +334,11 @@
             "/etc/pve"
           ]
         }
-      ]
+      ],
+      "nickname": "Office Root"
     },
     {
-      "host": "office.lan",
-      "nickname": "Office Admin",
+      "host": "office",
       "username": "admin",
       "args": [],
       "projects": [
@@ -348,11 +347,11 @@
             "~"
           ]
         }
-      ]
+      ],
+      "nickname": "Office Admin"
     },
     {
-      "host": "office.lan",
-      "nickname": "Office Fery",
+      "host": "office",
       "username": "fery",
       "args": [],
       "projects": [
@@ -361,11 +360,11 @@
             "~"
           ]
         }
-      ]
+      ],
+      "nickname": "Office Fery"
     },
     {
-      "host": "internal.lan",
-      "nickname": "Internal Admin",
+      "host": "internal",
       "args": [],
       "projects": [
         {
@@ -374,17 +373,31 @@
             "/opt/stacks"
           ]
         }
-      ]
+      ],
+      "nickname": "Internal Admin"
     },
     {
-      "host": "home.lan",
-      "nickname": "Home Admin",
+      "host": "home",
       "args": [],
       "projects": [
         {
           "paths": [
             "~",
             "/opt/stacks"
+          ]
+        }
+      ],
+      "nickname": "Home Admin"
+    },
+    {
+      "host": "workorder",
+      "username": "admin",
+      "args": [],
+      "projects": [
+        {
+          "paths": [
+            "~",
+            "/opt/workorder"
           ]
         }
       ]
@@ -395,7 +408,7 @@
       "projects": [
         {
           "paths": [
-            "~/containers",
+            "~/containers"
           ]
         }
       ]
