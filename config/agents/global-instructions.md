@@ -35,3 +35,4 @@
 ### Pull Requests & Issues
 
 - **No line wrapping:** PR titles/descriptions, issue titles/bodies, and all comments are **unwrapped prose** — write normal long lines and let the platform wrap them. Never hard-wrap or format them like commit messages; the 100-character wrap is commit-body-only.
+- **Load the skill first:** Before posting or resolving any GitHub issue, PR, review, or discussion comment — and before committing a review fix — load the `leaving-github-comments` skill. Quoting, attribution, and the `Ref:` trailer are its rules, not per-turn judgment calls.
