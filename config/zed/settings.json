@@ -143,13 +143,15 @@
     "OpenCode": {
       "favorite_config_option_values": {
         "model": [
-          "opencode-go/deepseek-v4.1-flash",
           "opencode-go/gpt-6-luna",
+          "opencode-go/deepseek-v4.1-flash",
+          "opencode-go/mimo-v2.6-flash",
           "opencode/deepseek-v4.1-flash-free",
           "opencode/mimo-v2.6-flash-free",
         ]
       },
       "default_config_options": {
+        "effort": "default",
         "model": "opencode-go/deepseek-v4.1-flash",
         "mode": "build",
       },
