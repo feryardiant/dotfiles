@@ -1,8 +1,0 @@
-{
-  "enableTelemetry": false,
-  "permissions": {
-    "allow": [
-      "command(jq)"
-    ]
-  }
-}
