@@ -11,6 +11,11 @@
           "CHROME_DEVTOOLS_MCP_NO_USAGE_STATISTICS": "1"
         }
       },
+      "playwright": {
+        "type": "local",
+        "disabled": false,
+        "command": ["playwright-mcp"],
+      },
       "context7": {
         "type": "local",
         "disabled": true,
@@ -20,11 +25,6 @@
         "type": "local",
         "disabled": true,
         "command": ["context-mode"],
-      },
-      "shadcn": {
-        "type": "local",
-        "disabled": true,
-        "command": ["shadcn", "mcp"]
       }
     },
   },
