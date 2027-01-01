@@ -1,4 +1,5 @@
 # https://github.com/jesseduffield/lazygit/blob/master/docs/Custom_Pagers.md
 git:
-  pagers:
-    - externalDiffCommand: difft --color=always
+  diffRenderers:
+    - command: difft --color=always
+      type: extDiff
