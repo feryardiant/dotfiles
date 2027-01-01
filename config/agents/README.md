@@ -1,19 +1,16 @@
 ---
 maps:
   ~/.agents/global-instructions.md: global-instructions.md
-  ~/.config/zed/AGENTS.md:
-    src: global-instructions.md
-    when: zed
-  ~/.config/kilo/skills:
-    src: skills
-    when: kilo
+  ~/.agents/skills/leaving-github-comments: skills/leaving-github-comments
+  ~/.agents/skills/receiving-code-review: skills/receiving-code-review
+  ~/.agents/skills/web-perf: skills/web-perf
+  ~/.agents/skills/rex: skills/rex
   ~/.config/opencode/AGENTS.md:
     src: global-instructions.md
     when: opencode
-  ~/.config/opencode/skills:
-    src: skills
-    when: opencode
-  ~/.agents/skills: skills
+  ~/.config/zed/AGENTS.md:
+    src: global-instructions.md
+    when: zed
 ---
 
 # Common AI Agents Config
