@@ -3,6 +3,11 @@
   "model": "opencode-go/deepseek-v4.1-flash",
   "mcp": {
     "servers": {
+      "browse": {
+        "type": "local",
+        "command": ["browse", "mcp"],
+        "disabled": false,
+      },
       "chrome-devtools": {
         "type": "local",
         "disabled": false,

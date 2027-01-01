@@ -1,5 +1,9 @@
 {
   "mcpServers": {
+    "browse": {
+      "command": "browse",
+      "args": ["mcp"]
+    },
     "chrome-devtools": {
       "enabled": false,
       "command": "chrome-devtools-mcp",
