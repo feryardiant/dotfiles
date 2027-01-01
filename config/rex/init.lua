@@ -5,7 +5,13 @@ local terminal = "com.superlogical.terminal"
 local function focused_cwd(ctx)
     local pwd = rex.block.call(terminal, "pwd", { block_id = ctx.block_id })
     if pwd and pwd.pwd then
-        return (pwd.pwd:gsub("^file://[^/]*", ""))
+        local path = pwd.pwd:match("^file://[^/]*(.*)$")
+        if path then
+            return (path:gsub("%%(%x%x)", function(hex)
+                return string.char(tonumber(hex, 16))
+            end))
+        end
+        return pwd.pwd
     end
 
     -- Fallback
