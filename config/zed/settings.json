@@ -229,7 +229,7 @@
     ]
   },
   "git": {
-    "worktree_directory": ".git/zed-worktrees"
+    "worktree_directory": "../_.Worktrees"
   },
   "git_panel": {
     "file_icons": true,
