@@ -8,9 +8,7 @@ maps:
   ~/.config/opencode/AGENTS.md:
     src: global-instructions.md
     when: opencode
-  ~/.config/zed/AGENTS.md:
-    src: global-instructions.md
-    when: zed
+  ~/.config/zed/AGENTS.md: global-instructions.md
 ---
 
 # Common AI Agents Config

@@ -4,6 +4,7 @@ set -u
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 LINK="$ROOT/scripts/link.sh"
 . "$ROOT/scripts/tests/harness.sh"
+. "$ROOT/scripts/lib.sh"
 FIX=$(mktemp -d); trap 'rm -rf "$FIX"' EXIT
 
 # 1) Real corpus in a sandbox HOME — every mapping visited, none failed (Review Focus 4)
@@ -13,7 +14,14 @@ t corpus 'exits zero on the real corpus' "0" "$rc1"
 sum=$(printf '%s\n' "$out1" | tail -1)
 t corpus 'reports zero failed links' "0" "$(printf '%s' "$sum" | sed -n 's/.* \([0-9][0-9]*\) failed.*/\1/p')"
 total=$(printf '%s\n' "$out1" | grep -cE '^  (linked|in place|gated|would|copied|missing) ')
-t corpus 'visits all 23 mappings' "23" "$total"
+expected=0
+for readme in "$ROOT/config/README.md" "$ROOT/config"/*/README.md; do
+  [ -f "$readme" ] || continue
+  while IFS= read -r line; do
+    [ -n "$line" ] && expected=$((expected + 1))
+  done <<< "$(fm_entries "$readme")"
+done
+t corpus "visits all $expected mappings" "$expected" "$total"
 gated=$(printf '%s' "$sum" | sed -n 's/.* \([0-9][0-9]*\) gated.*/\1/p')
 [ "${gated:-0}" -gt 0 ] && g=1 || g=0
 t corpus 'gates `wakatime-cli` (not installed here)' "1" "$g"
